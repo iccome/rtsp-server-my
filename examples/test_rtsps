@@ -1,0 +1,6 @@
+./test-launch --enable-tls --cert-file server.pem   "( filesrc location=/home/garry/project/code/android/camera/camera_linux/multi-camera/video_decoder/resources/mp4_HEVC_AAC.mp4 ! qtdemux ! h265parse ! rtph265pay name=pay0 pt=96 )"
+./test-launch "( filesrc location=/home/garry/project/code/android/camera/camera_linux/multi-camera/video_decoder/resources/mp4_HEVC_AAC.mp4 ! qtdemux ! h265parse ! rtph265pay name=pay0 pt=96 )"
+
+
+#16Mbps
+./test-launch "( filesrc location=/home/garry/project/code/android/camera/camera_linux/multi-camera/video_decoder/resources/out_1080p_16m.mp4 ! qtdemux ! h265parse ! rtph265pay name=pay0 pt=96 )"
